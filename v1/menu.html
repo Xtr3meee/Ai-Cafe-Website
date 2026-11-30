@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Menu | The Cafe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Literata:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="bar">
+<a class="logo" href="index.html"><svg viewBox="0 0 64 64" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 26h34v12a14 14 0 0 1-14 14h-6a14 14 0 0 1-14-14z" fill="var(--hot)"/><path d="M46 29h4a6 6 0 0 1 0 12h-5"/><path d="M22 8c-3 4 3 6 0 11M32 8c-3 4 3 6 0 11"/></svg>The Cafe</a>
+<div class="navwrap"><nav aria-label="Main"><a href="index.html">Home</a> <a href="menu.html" aria-current="page">Menu</a> <a href="about.html">About</a> <a href="contact.html">Order or contact</a></nav><a class="pill" href="contact.html" aria-label="Your order, 0 items"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span id="cc">0</span></a></div>
+</div></header>
+<main id="main" tabindex="-1">
+<h1>Menu</h1>
+<p class="lead">Prices in rupees. Tap Add to build an order, then finish on the order page.</p>
+<h2>Coffee and tea</h2><div class="grid" data-cat="drinks"></div>
+<h2>Food</h2><div class="grid" data-cat="food"></div>
+<h2>House specials</h2><p class="lead">Things you will not find at the mall. Made in small batches, so they can run out by evening.</p><div class="grid" data-cat="specials"></div>
+</main>
+<footer>© The Cafe. Student prototype: orders are not sent anywhere.</footer>
+<script src="script.js"></script>
+</body>
+</html>
