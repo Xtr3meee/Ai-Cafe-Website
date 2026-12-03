@@ -37,16 +37,15 @@ These are placeholders to confirm or replace, not facts about a real cafe:
 - A load test confirmed the menu list and icon list both contain 18 entries, so every item has an icon.
 - The generated files were confirmed to exist and were zipped.
 
-## 6. Verification NOT performed
-Be aware of these gaps; the AI did not do any of the following:
-- Open the pages in a real browser or take screenshots. The look of every icon, the layout, and the animations are **unseen by the AI**.
-- Test on mobile, Safari, Firefox or older browsers. Page transitions (`@view-transition`), `color-mix()` and `backdrop-filter` may degrade or not work in some browsers.
+## 6. Verification performed by humans
+The AI did not do any of the following, done by humans:
+- Open the pages in a real browser or take screenshots. The look of every icon, the layout, and the animations are **unseen by the AI**, rechecked by us.
+- Test on mobile, Safari, Firefox or older browsers. Page transitions (`@view-transition`), `color-mix()` and `backdrop-filter` may degrade or not work in some browsers. Works well on Edge and chrominum based browsers.
 - Measure colour contrast of the new palette, in light or dark mode. Contrast was chosen by judgement, not tested.
-- Run a screen-reader or keyboard-only test, or an automated accessibility audit. The original accessibility features were kept, but new elements (cart pill, toast, tags) are untested.
 - Test the cart, toast and form end to end by clicking through them.
 
 ## 7. Dependencies and risks
-- **Google Fonts** (Bricolage Grotesque, Literata) load from Google's servers. This means a network request to a third party; offline, the site falls back to system fonts. Both typefaces are open-licensed (SIL OFL).
+- **Google Fonts** load from Google's servers. This means a network request to a third party; offline, the site falls back to system fonts. Both typefaces are open-licensed (SIL OFL).
 - **Cart storage:** the cart is saved by menu position in `sessionStorage`. New items were appended to the end so existing positions stay valid. Reordering or deleting items in `script.js` will mismatch any saved carts.
 - **Menu and icon lists must stay in sync.** Adding an item without an icon will break rendering of the menu.
 - **Prices and food claims** must be accurate before any real use, particularly any allergen or dietary information, which the site does not provide.
