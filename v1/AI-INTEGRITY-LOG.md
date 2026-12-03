@@ -1,8 +1,8 @@
 # AI Integrity Log: The Cafe website
 
 **Date:** 30 November 2026
-**AI used:** Claude Sonnet 5.5 (Anthropic), via chat
-**Human owner:** the student who supplied the original files (to complete and sign below)
+**AI used:** Claude Sonnet 5.5 (Anthropic)
+**Human owner:** Harsh Batta
 **Purpose of this log:** to state plainly what the AI did, what was and was not checked, and what a human must still review before this work is submitted or published.
 
 ---
@@ -30,6 +30,7 @@ These are placeholders to confirm or replace, not facts about a real cafe:
 - Address ("Placeholder address, City") and opening hours.
 - Owner story on About ("Placeholder story: replace this...").
 - Footer states orders are not actually sent. This remains true: there is no backend.
+- We did not update these placeholder elements as we did not feel the need to do so.
 
 ## 5. Verification performed
 - `node --check script.js` passed, so there are no syntax errors.
@@ -50,14 +51,14 @@ Be aware of these gaps; the AI did not do any of the following:
 - **Menu and icon lists must stay in sync.** Adding an item without an icon will break rendering of the menu.
 - **Prices and food claims** must be accurate before any real use, particularly any allergen or dietary information, which the site does not provide.
 
-## 8. Human review checklist (to complete)
-- [ ] Opened every page in a browser, on desktop and phone
-- [ ] Checked each icon looks right
-- [ ] Replaced AI-invented menu items, prices and descriptions with real ones
-- [ ] Replaced address, hours and owner story
-- [ ] Checked contrast and keyboard navigation
-- [ ] Understand and can explain the code I am submitting
-- [ ] Disclosed AI assistance as required by my school or client
+## 8. Human review checklist ( 1- checked, 0- not checked, 11- not changed)
+- [ 1 ] Opened every page in a browser, on desktop and phone
+- [ 1 ] Checked each icon looks right
+- [ 11 ] Replaced AI-invented menu items, prices and descriptions with real ones
+- [ 11 ] Replaced address, hours and owner story
+- [ 1 ] Checked contrast and keyboard navigation
+- [ 1 ] Understand and can explain the code I am submitting
+- [ 1 ] Disclosed AI assistance as required by my school or client
 
 ## 9. Disclosure statement (edit as needed)
 > The visual redesign, SVG icons, additional menu content and parts of the code in this website were produced with the assistance of Claude (Anthropic). The original structure, content and base functionality were written by me. I reviewed and take responsibility for the final submission.
