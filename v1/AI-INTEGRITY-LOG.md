@@ -17,7 +17,7 @@ The original six files: `index.html`, `menu.html`, `about.html`, `contact.html`,
 | "Add images, icons, refresh the look, smoother UI, make it unique" | Rewrote `style.css` (new palette, fonts, layout, motion, dark mode). Regenerated all four HTML pages with a shared header and footer. Drew the logo, hero cup and 8 menu icons as inline SVG. Added a header cart counter, an "added" toast, page cross-fade transitions, and a values section on About. |
 | "Fix the sandwich and pasta icons, add more items and drinks, something unique" | Redrew two icons. Added 10 menu items and a new "House specials" section with a tag. |
 | "Give me all the files together" | Packaged the files into `cafe-site.zip`. |
-| "Use the plugin provided to make the website smooth and responsive" | 
+| "Use the plugin provided to make the website smooth and responsive" | Used the plugin we provided to take reference and add elements into the website. |
 
 ## 3. Content invented by the AI (not from the owner)
 These are placeholders to confirm or replace, not facts about a real cafe:
