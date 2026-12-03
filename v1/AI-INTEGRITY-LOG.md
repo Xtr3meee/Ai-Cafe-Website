@@ -8,7 +8,7 @@
 ---
 
 ## 1. What was supplied by the human
-The original six files: `index.html`, `menu.html`, `about.html`, `contact.html`, `style.css`, `script.js`. This included the cafe concept, page structure, copy, the original 8 menu items and prices, the cart and order-form logic, and the accessibility groundwork (skip link, `aria-current`, form error handling, focus styles).
+The original prompt, with basic idea around it. This included the cafe concept, page structure, copy, the original 8 menu items and prices, the cart and order-form logic, and the accessibility groundwork (skip link, `aria-current`, form error handling, focus styles).
 
 ## 2. What the AI did, by request
 
