@@ -62,4 +62,5 @@ Be aware of these gaps; the AI did not do any of the following:
 ## 9. Disclosure statement (edit as needed)
 > The visual redesign, SVG icons, additional menu content and parts of the code in this website were produced with the assistance of Claude (Anthropic). The original structure, content and base functionality were written by me. I reviewed and take responsibility for the final submission.
 
-**Reviewed by:** ______________________  **Date:** ______________
+**Reviewed by:** Harsh **Date:** 30/11/26
+
